@@ -1,3 +1,5 @@
+package LR7;
+
 public class BiggestNumber {
 
     static class FindMaxInRow implements Runnable {

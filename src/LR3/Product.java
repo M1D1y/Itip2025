@@ -1,3 +1,5 @@
+package LR3;
+
 class Product {
     private String name;
     private String description;

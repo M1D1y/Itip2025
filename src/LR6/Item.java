@@ -1,3 +1,5 @@
+package LR6;
+
 public class Item {
     String name;
     Integer cost;

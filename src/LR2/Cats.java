@@ -1,3 +1,5 @@
+package LR2;
+
 public class Cats extends Animals {
     private String color;
 

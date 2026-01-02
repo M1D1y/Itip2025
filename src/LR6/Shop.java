@@ -1,3 +1,5 @@
+package LR6;
+
 import java.util.*;
 
 public class Shop {

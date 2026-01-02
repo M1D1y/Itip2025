@@ -1,3 +1,5 @@
+package LR4;
+
 public class ArrayAverage {
     public static void main(String[] args){
         Object[] arr1 = {1, 2, 3, 4};

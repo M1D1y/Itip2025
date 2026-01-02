@@ -1,3 +1,5 @@
+package LR2;
+
 public class Parrot extends Animals {
     private String species;
 

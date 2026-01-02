@@ -1,3 +1,5 @@
+package LR2;
+
 public class Fish extends Animals {
     private String waterType;
 

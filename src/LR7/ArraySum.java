@@ -1,3 +1,5 @@
+package LR7;
+
 public class ArraySum{
     static class SumArray implements Runnable {
         private final int[] array;

@@ -1,3 +1,5 @@
+package LR2;
+
 public abstract class Animals {
     private String name;
     private int age;

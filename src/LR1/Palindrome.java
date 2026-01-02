@@ -1,3 +1,5 @@
+package LR1;
+
 public class Palindrome {
     public static String reverseString(String s) {
         String reversed = "";
